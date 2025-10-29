@@ -1,0 +1,236 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    background-color: black;
+    color: white;
+    height: 50px;
+    padding: 1px 5px;
+}
+.header-ttl{
+    font-size: 12px;
+    width: 50%;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+.header-nav-list{
+    font-size: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    font-weight: bold;
+    align-items: center;
+}
+.header-nav-item:not(:last-child) {
+    margin-right: 3px;
+}
+
+.mv{
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),url(../img/dq/top.jpeg) center/cover;
+    height: 90vh;
+    width: 100vw;
+    position: relative;
+}
+
+.card-flex {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    /* max-width: 300px; */
+    /* min-width: 200px; */
+    max-width: 100%;
+    min-width:60%;
+    padding: 5px;
+    /* max-height: auto; */
+    background-color: rgba(255, 255, 255, 0.5);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    gap: 5px;
+}
+
+.card {
+    width: 75%;
+    height: 65%;
+    border: 3px solid rgba(0, 0, 0, 0.386);
+    /* margin: 5px; */
+    overflow: hidden;
+}
+
+.card__img {
+    background-color: rgba(86, 210, 245, 0.566);
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+
+}
+
+.card__img img {
+    width: 100%;
+    /* height: inherit; */
+    padding: auto auto;
+    aspect-ratio: 16 / 9;
+}
+
+.card__text {
+    margin: 3px;
+}
+
+.card__text-cat-device {
+    display: inline-block;
+    border-radius: 5px;
+    background-color: #008888;
+    color: white;
+    font-weight: bold;
+    font-size: 9px;
+    padding: 4px;
+    margin: 4px 1px;
+}
+
+.card__text-co {
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.card__text-date {
+    font-size: 10px;
+    /* display: inline-block; */
+    margin: 4px;
+    text-align: right;
+}
+.card__text-date::after{
+    content: "発売";
+}
+
+@media screen and (min-width: 768px) {
+    .header {
+        height: 20px;
+        padding: 25px;
+    }
+
+    .header-ttl {
+        font-size: 24px;
+        font-weight: 800;
+        width: 50%;
+    }
+
+    .header-nav-list {
+        font-size: 24px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .header-nav-item:not(:last-child) {
+        margin-right: 30px;
+    }
+
+    .card-flex {
+        max-width: 750px;
+        min-width: 600px;
+        max-height: auto;
+        padding: 20px 10px;
+    }
+
+    .card {
+        width: 36%;
+        height: 20%;
+    }
+
+    .card__img {
+        /* width: 100%; */
+        /* height: 60%; */
+    }
+
+    .card__img img {
+        /* width: 240px; */
+        /* height: 160px; */
+        width: inherit;
+        height: inherit;
+        padding: auto auto;
+        aspect-ratio: 14 / 9;
+    }
+
+    .card__text {
+        margin: 10px 20px;
+    }
+
+    .card__text-cat-device {
+        font-size: 10px;
+    }
+
+    .card__text-co {
+        font-size: 16px;
+    }
+
+    .card__text-date {
+        font-size: 12px;
+    }
+}
+
+@media screen and (min-width: 1000px) {
+    .header {
+        height: 16px;
+        padding: 30px;
+        /* height: 10vh; */
+    }
+    .header-ttl {
+        font-size: 34px;
+        font-weight: 800;
+        width: 50%;
+    }
+    .header-nav-list {
+        font-size: 24px;
+        padding: 0;
+        margin: 0;
+    }
+    .header-nav-item:not(:last-child) {
+        margin-right: 50px;
+    }
+    .mv {
+        height: 82vh;
+    }
+    .card-flex {
+        max-width: 2048px;
+        min-width: 780px;
+        max-height: auto;
+        padding: 16px;
+        }
+    .card {
+        width: 26%;
+        height: 26%;
+    }
+    .card__img{
+        /* width: 100%; */
+        /* height: 60%; */
+    }
+    .card__img img {
+        /* width: 240px; */
+        /* height: 160px; */
+        width: inherit;
+        height: inherit;
+        padding: auto auto;
+        aspect-ratio: 14 / 9;
+    }
+
+    .card__text {
+        margin: 5px 10px;
+    }
+
+    .card__text-cat-device {
+        font-size: 12px;
+    }
+    .card__text-co {
+        font-size: 18px;
+    }
+
+    .card__text-date {
+        font-size: 14px;
+    }
+}

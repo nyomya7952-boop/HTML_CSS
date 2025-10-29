@@ -1,0 +1,229 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    background-color: black;
+    color: white;
+    height: 50px;
+    padding: 1px 5px;
+}
+
+.header-ttl {
+    font-size: 12px;
+    width: 50%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.header-nav-list {
+    font-size: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    font-weight: bold;
+    align-items: center;
+}
+
+.header-nav-item:not(:last-child) {
+    margin-right: 3px;
+}
+
+.mv {
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url(../img/dq/top.jpeg) center/cover;
+    height: 90vh;
+    width: 100vw;
+    position: relative;
+}
+
+.intro-block {
+    max-width: 310px;
+    /* width: 200px; */
+    min-width: 280px;
+    max-height: auto;
+    background-color: rgba(255, 255, 255, 0.5);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 5px;
+}
+
+.intro-block img {
+    display: block;
+    width: 70%;
+    margin: 1px auto 30px auto;
+}
+
+.intro-text {
+    font-size: 13px;
+    font-family: 'Franklin Gothic Medium', 'Meiryo UI', Arial, sans-serif;
+    margin-bottom: 20px;
+    line-height:1.3
+}
+
+.dqlist {
+    font-size: 10px;
+    font-family: 'Franklin Gothic Medium', 'Meiryo UI', Arial, sans-serif;
+    border-collapse: collapse;
+    border: 1px solid black;
+    /* 列の割合を指定する */
+    table-layout: fixed;
+    width: 100%;
+    /* 単語の途中でも改行OK */
+    word-wrap: break-word;
+    /* 折り返しを許可 */
+    white-space: normal;
+}
+
+.dqlist caption {
+    font-size: 12px;
+    font-weight: bold;
+    padding: 1px;
+    text-align: center;
+}
+
+.dqlist td {
+    border: 0.5px solid rgb(97, 97, 97);
+    padding: 3px;
+    text-align: center;
+}
+
+.dqlist th {
+    border: 0.5px solid rgb(97, 97, 97);
+    font-weight: bold;
+    background-color: aquamarine;
+    padding: 3px;
+}
+
+
+@media screen and (min-width: 768px) {
+    .header {
+        height: 20px;
+        padding: 25px;
+    }
+
+    .header-ttl {
+        font-size: 24px;
+        font-weight: 800;
+        width: 50%;
+    }
+
+    .header-nav-list {
+        font-size: 24px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .header-nav-item:not(:last-child) {
+        margin-right: 30px;
+    }
+
+    .intro-block {
+        max-width: 750px;
+        min-width: 600px;
+        max-height: auto;
+        padding: 20px 30px;
+    }
+
+    .intro-block img {
+        width: 60%;
+        margin: 10px auto 30px auto;
+    }
+
+    .intro-text {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+
+    .dqlist {
+        font-size: 13px;
+        border: 3px solid black;
+    }
+
+    .dqlist caption {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    .dqlist td {
+        padding: 5px;
+    }
+
+    .dqlist th {
+        border: 0.5px solid rgb(97, 97, 97);
+        font-weight: bold;
+        background-color: aquamarine;
+        padding: 5px;
+    }
+}
+
+@media screen and (min-width: 1000px) {
+    .header {
+            height: 16px;
+            padding: 30px;
+    }
+
+    .header-ttl {
+        font-size: 34px;
+        font-weight: 800;
+        width: 50%;
+    }
+
+    .header-nav-list {
+        font-size: 24px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .header-nav-item:not(:last-child) {
+        margin-right: 50px;
+    }
+
+    .mv {
+        height: 82vh;
+    }
+
+    .intro-block {
+        max-width: 1024px;
+        min-width: 780px;
+        max-height: auto;
+        padding: 10px;
+    }
+
+    .intro-block img{
+        width: 45%;
+        margin: 5px auto 10px auto;
+    }
+
+    .intro-text {
+        font-size: 16px;
+        margin-bottom: 10px;
+}
+
+    .dqlist {
+        font-size: 12px;
+        border: 3px solid black;
+    }
+
+    .dqlist caption {
+        font-size: 16px;
+        padding: 6px;
+    }
+
+    .dqlist td {
+        padding: 4px;
+    }
+
+    .dqlist th {
+        border: 0.5px solid rgb(97, 97, 97);
+        font-weight: bold;
+        background-color: aquamarine;
+        padding:4px;
+    }
+
+}
